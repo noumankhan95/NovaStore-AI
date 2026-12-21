@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local data
+checkpoints.sqlite
+checkpoints.sqlite-*
+
+# editor
+.vscode/
+.idea/

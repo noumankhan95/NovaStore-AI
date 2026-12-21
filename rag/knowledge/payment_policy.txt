@@ -1,0 +1,12 @@
+NovaStore Payment Policy
+
+NovaStore accepts Visa, Mastercard and PayPal.
+
+Customers are charged when their order is confirmed.
+
+Failed payments do not result in confirmed orders.
+
+Refunds are issued to the original payment method.
+
+Customer support employees will never request passwords,
+card PINs or complete credit card numbers.
