@@ -4,7 +4,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.vectorstores import InMemoryVectorStore
 from langchain_openai import OpenAIEmbeddings
 BASE_DIR = Path(__file__).resolve().parent.parent
-knowledge_dir = BASE_DIR / "rag" / "knowledge"
+knowledge_dir = BASE_DIR / "knowledge"
 def load_documents():
     docs=[]
 
